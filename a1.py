@@ -1,0 +1,6 @@
+print("welcome to python course")
+print(1234567)
+print("10+5=", 10+5)
+print("Hello Python\n")
+print("I purchased a bag of", 100, end="$")
+print("I purchased a bag of", 100, end="$")
